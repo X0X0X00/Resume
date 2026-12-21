@@ -122,7 +122,7 @@
 \section{Selected Publications}
 \resumeSubHeadingListStart
   \resumeProjectHeading
-    {\href{https://arxiv.org/abs/2609.31957}{\makecell[l]{CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training Computer-Use Agents\\on Interactive CAPTCHAs}}}{\textbf{ICLR, 2027}}
+    {\href{https://arxiv.org/abs/2609.31957}{\makecell[l]{CaptchaArena: A Large-Scale, Fine-Grained Dataset for Training\\Computer-Use Agents on Interactive CAPTCHAs}}}{\textbf{ICLR 2027}}
   \resumeProjectHeading
     {\href{https://arxiv.org/abs/2612.19411}{Beyond the Reward Curve: Profiling and Predicting the Systems Cost of RL Post-Training}}{\textbf{arXiv, 2026}}
   \resumeProjectHeading
@@ -140,8 +140,23 @@
 \resumeSubHeadingListStart
 
   \resumeSubheading
+    {Columbia University, Wan Lab}{New York, NY}
+    {Graduate Student Researcher, Agent Memory; Supervisor: Prof. Zishen Wan}{Nov. 2026 -- Present}
+
+  \resumeSubheading
+    {The Ohio State University, Prof. Huan Sun's Group}{Remote}
+    {Research Collaborator, Computer-Use Agents; Supervisor: Prof. Huan Sun}{Nov. 2026 -- Present}
+
+  \resumeSubheading
     {Zhejiang University, College of Computer Science and Technology}{Hangzhou, China / Hybrid}
     {Researcher; Supervisor: Dr. Linchao Zhu}{Feb. 2025 -- Present}
+
+  \resumeSubSubheading
+    {\textbf{Tactile Robot-Use Agents} $|$ Research Assistant}{Dec. 2026 -- Present}
+  \resumeItemListStart
+    \resumeItem{Studying how tactile sensing can strengthen physical reasoning in vision-language-model-based robot agents.}
+    \resumeItem{Reproducing prior robot-use agent methods in simulation and on a physical robot arm, and surveying tactile VLM benchmarks.}
+  \resumeItemListEnd
 
   \resumeSubSubheading
     {\textbf{CaptchaArena} $|$ Project Lead \& First Author $|$ ICLR 2027}{Jan. 2026 -- Present}
@@ -157,17 +172,17 @@
   \resumeItemListStart
     \resumeItem{Built and manually annotated a \textbf{300+ trajectory} cross-platform benchmark for long-horizon computer-use agents, with trajectory-level verdicts and dense step-level supervision across web, desktop, and mobile environments.}
     \resumeItem{Designed fine-grained reward criteria covering milestones, correct decisions, error correction, off-path behavior, and harmful actions; conducted human evaluation and model-vs.-human disagreement analysis at the step level.}
-    \resumeItem{Performed systematic error analysis of rule-based and model-based reward signals, identifying rule--human disagreement across multiple CUA environments and motivating learned reward models for long-horizon agent evaluation.}
+    \resumeItem{Performed systematic error analysis of rule- and model-based reward signals, identifying rule--human disagreement across CUA environments and motivating learned reward models for long-horizon agent evaluation.}
     \resumeItem{Contributed to distillation and SFT training of \textbf{SeekJudge-9B}, analyzing reasoning, formatting, and termination failure modes and iterating on training data and supervision strategies.}
   \resumeItemListEnd
 
   \resumeSubSubheading
     {\textbf{Agent Memory / Conversational Inertia} $|$ ICML 2026}{Feb. 2025 -- Aug. 2026}
   \resumeItemListStart
-    \resumeItem{Implemented task-specific trajectory summarization for long-horizon LLM agents across Maze, WebShop, Wordle, SciWorld, and TextCraft, compressing multi-turn observation-action histories while preserving task-critical state and progress.}
-    \resumeItem{Designed environment-aware memory representations and summarization prompts, selectively retaining navigation state, completed subgoals, constraints, prior actions, and unresolved information for downstream agent decision-making.}
+    \resumeItem{Implemented task-specific trajectory summarization for long-horizon LLM agents across Maze, WebShop, Wordle, SciWorld, and TextCraft, compressing observation-action histories while preserving task-critical state.}
+    \resumeItem{Designed environment-aware memory representations and summarization prompts, retaining navigation state, completed subgoals, constraints, prior actions, and unresolved information for downstream decisions.}
     \resumeItem{Benchmarked summarization against alternative context-management strategies across heterogeneous \textbf{AgentGym} environments, analyzing the trade-off between history retention and conversational inertia; training-free summary prompts improved Maze success from 85.5\% to \textbf{90.0\%}.}
-    \resumeItem{Conducted failure and behavioral analysis of long-context agents, building attention diagnostics that link system-token ratio $\rightarrow$ system attention $\rightarrow$ task success, and studying action repetition, exploration, and error propagation.}
+    \resumeItem{Analyzed failure modes of long-context agents with attention diagnostics linking system-token ratio $\rightarrow$ system attention $\rightarrow$ task success, studying action repetition, exploration, and error propagation.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
@@ -181,15 +196,14 @@
     {AI Engineer Intern}{Jan. 2026 -- Mar. 2026}
   \resumeItemListStart
     \resumeItem{Designed an end-to-end multimodal retrieval system over \textbf{770K+ images}, supporting text-to-image and image-to-image search through FAISS ANN retrieval, reranking, and score fusion, with \textbf{$<$50 ms} vector recall and $\sim$100--500 ms end-to-end query latency.}
-    \resumeItem{Built a multilingual webpage classification pipeline across 8 topic domains; labeled $\sim$6K pages, curated 7.5K+ samples, and benchmarked \textbf{13 approaches} spanning embedding classifiers, contrastive learning, LoRA, clustering, and retrieval/reranking.}
-    \resumeItem{Improved classification from 62.5\% to \textbf{87.75\% Top-1} (97.6\% Top-2) and deployed the final lightweight 264 KB model as a containerized REST API.}
+    \resumeItem{Built a multilingual webpage classification pipeline across 8 topic domains ($\sim$6K labeled pages, 7.5K+ samples), benchmarking \textbf{13 approaches} from embedding classifiers to LoRA and retrieval/reranking; raised Top-1 accuracy from 62.5\% to \textbf{87.75\%} (97.6\% Top-2) and deployed a 264 KB model as a containerized REST API.}
   \resumeItemListEnd
 
   \resumeSubheading
     {Merit Interactive Co., Ltd.}{Hangzhou, China}
     {Algorithm Intern}{Jul. 2024 -- Aug. 2024}
   \resumeItemListStart
-    \resumeItem{Built mobile-app analytics datasets from raw user logs with SQL, automating Top-100 installation and uninstallation rankings; developed Logistic Regression and LightGBM models forecasting next-week trending applications.}
+    \resumeItem{Built app-analytics datasets from raw user logs with SQL, automating Top-100 installation and uninstallation rankings; developed Logistic Regression and LightGBM models forecasting next-week trending apps.}
   \resumeItemListEnd
 
 \resumeSubHeadingListEnd
